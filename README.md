@@ -1,5 +1,5 @@
 <h1 align="center">Salom, men Suxrob! 👋</h1>
-<h3 align="center">Web va Android Dasturchiman 💻📱</h3>
+<h3 align="center">Web va Android Dasturchiman 💻 📱</h3>
 
 <br>
 
