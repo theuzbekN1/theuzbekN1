@@ -1,5 +1,5 @@
 <h1 align="center">Salom, men Suxrob! 👋</h1>
-<h3 align="center">Web va Android Dasturchiman 💻 📱</h3>
+<h3 align="center">Web, Game & Bot Dasturchiman 💻 🎮 🤖</h3>
 
 <br>
 
@@ -11,23 +11,36 @@
 ---
 
 ### 👨‍💻 Men Haqimda
-* 🌱 Hozirda **Web va Android** yo'nalishlarida loyihalar ustida ishlayapman va doimiy ravishda o'z ustimda ishlayman.
-* 🚀 Yangi texnologiyalarni o'rganish va qiziqarli ilovalar yaratishni yoqtiraman.
-* 🎯 Maqsadim — foydali va sifatli dasturiy mahsulotlar yaratish.
+- 🌱 Hozirda **Web ilovalar, 2D/3D o‘yinlar, Telegram/Discord botlar va Android** yo‘nalishlarida loyihalar yaratyapman.
+- 🚀 Yangi texnologiyalarni tez o‘rganib, g‘oyalarni real ishlaydigan mahsulotlarga aylantirishni yoqtiraman.
+- 🛠️ Foydalanuvchilar, o‘qituvchilar va geymerlar hamjamiyati uchun foydali va qiziqarli vositalar quraman (masalan: *PIXEL CITY*, *AlgoritmUZ*, *O‘qituvchi Materiallari*, *ChoyPlay* va shaxsiy portfolio saytim).
+- 🎯 Maqsadim — yengil, tezkor va hammaga foydali dasturiy mahsulotlar yaratish.
+- 🎮 Bo‘sh vaqtlarimda o‘yin o‘ynash va yangi g‘oyalarni sinab ko‘rish bilan shug‘ullanaman.
 
 ---
 
 ### 🛠 Texnologiyalar va Qurollar
 
 <p align="center">
-  <!-- Web Texnologiyalari -->
+  <!-- Frontend & Web -->
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
- 
-  <!-- Android Texnologiyalari -->
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" />
+
+  <!-- Backend, Bots & Desktop -->
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" />
+
+  <!-- Android & Game Dev -->
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
   <img src="https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/Roblox_Studio-00A2FF?style=for-the-badge&logo=roblox&logoColor=white" />
 
   <!-- Boshqa qulayliklar -->
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
