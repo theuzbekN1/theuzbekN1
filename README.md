@@ -13,7 +13,7 @@
 ### 👨‍💻 Men Haqimda
 - 🌱 Hozirda **Web ilovalar, 2D/3D o‘yinlar, Telegram/Discord botlar va Android** yo‘nalishlarida loyihalar yaratyapman.
 - 🚀 Yangi texnologiyalarni tez o‘rganib, g‘oyalarni real ishlaydigan mahsulotlarga aylantirishni yoqtiraman.
-- 🛠️ Foydalanuvchilar, o‘qituvchilar va geymerlar hamjamiyati uchun foydali va qiziqarli vositalar quraman (masalan: *PIXEL CITY*, *AlgoritmUZ*, *O‘qituvchi Materiallari*, *ChoyPlay* va shaxsiy portfolio saytim).
+- 🛠️ Foydalanuvchilar, o‘qituvchilar va geymerlar hamjamiyati uchun foydali va qiziqarli vositalar quraman
 - 🎯 Maqsadim — yengil, tezkor va hammaga foydali dasturiy mahsulotlar yaratish.
 - 🎮 Bo‘sh vaqtlarimda o‘yin o‘ynash va yangi g‘oyalarni sinab ko‘rish bilan shug‘ullanaman.
 
